@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cálculos Matemáticos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="container text-center mt-5">
+  <h2>ll serie parcial</h2>
+
+  <div class="opcion">
+    <h3>1. Cuadrado</h3>
+    <input type="number" id="ladoCuadrado" placeholder="Lado">
+    <button onclick="calcularCuadrado()">Calcular</button>
+    <div id="resultadoCuadrado"></div>
+  </div>
+
+  <div class="opcion">
+    <h3>2. Rectángulo</h3>
+    <input type="number" id="baseRect" placeholder="Base">
+    <input type="number" id="alturaRect" placeholder="Altura">
+    <button onclick="calcularRectangulo()">Calcular</button>
+    <div id="resultadoRectangulo"></div>
+  </div>
+
+  <div class="opcion">
+    <h3>3. Triángulo</h3>
+    <input type="number" id="baseTri" placeholder="Base">
+    <input type="number" id="alturaTri" placeholder="Altura">
+    <button onclick="calcularTriangulo()">Calcular</button>
+    <div id="resultadoTriangulo"></div>
+  </div>
+
+  <div class="opcion">
+    <h3>4. Esfera</h3>
+    <input type="number" id="radioEsfera" placeholder="Radio">
+    <button onclick="calcularEsfera()">Calcular</button>
+    <div id="resultadoEsfera"></div>
+  </div>
+
+  <div class="opcion">
+    <h3>5. Vector</h3>
+    <button onclick="guardarVector()">Ingresar 10 números</button>
+    <div id="resultadoVector"></div>
+  </div>
+
+  <!-- Scripts individuales -->
+  <script src="cuadrado.js"></script>
+  <script src="rectangulo.js"></script>
+  <script src="triangulo.js"></script>
+  <script src="esfera.js"></script>
+  <script src="vector.js"></script>
+</body>
+</html>
